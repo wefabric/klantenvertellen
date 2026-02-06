@@ -1,0 +1,37 @@
+{
+    "name": "wefabric/klantenvertellen",
+    "description": "A Laravel package for Klantenvertellen integration",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Sebastiaan Hartman",
+            "email": "sebastiaan@wefabric.nl"
+        }
+    ],
+    "require": {
+        "php": "^8.0",
+        "illuminate/support": "^8.0|^9.0|^10.0|^11.0|^12.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^6.0|^7.0|^8.0|^9.0|^10.0",
+        "phpunit/phpunit": "^9.0|^10.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Wefabric\\Klantenvertellen\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Wefabric\\Klantenvertellen\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Wefabric\\Klantenvertellen\\KlantenvertellenServiceProvider"
+            ]
+        }
+    }
+}
