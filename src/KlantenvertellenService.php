@@ -119,7 +119,7 @@ class KlantenvertellenService
      */
     protected function rememberInCache(\Closure $callback): ?string
     {
-        return Cache::remember('klantenvertellen_xml_content', now()->addMinutes(config('klantenvertellen.cache_duration', 1440)), $callback);
+        return Cache::remember('klantenvertellen_xml_content', now()->addMinutes((int)config('klantenvertellen.cache_duration', 1440)), $callback);
     }
 
     /**
